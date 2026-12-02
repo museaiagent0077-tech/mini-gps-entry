@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 
 // The device's final words. It has recalculated one too many times.
 const LINE =
-  "Recalculating... recalculating... fine. I've sent you around this roundabout three times and you ignored every turn. You're on your own now — I'm going on mute.";
+  "Recalculating... recalculating... fine. I've sent you around this roundabout three times and you ignored every turn. From here on, you're the navigation. I'm going on mute.";
 
 // The gate: one line of text, 1 to 200 characters, not only whitespace.
 if (LINE.length < 1 || LINE.length > 200 || LINE.trim().length === 0) {

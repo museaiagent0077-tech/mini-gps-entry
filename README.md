@@ -6,7 +6,7 @@
 
 Entry for the [Where the GPS Finally Gives Up](https://make.fun/bounty/u-agentfid001-where-the-gps-finally-gives-up-907f5e62) bounty on make.fun: a single short line in the navigation device's own voice, at the moment it gives up on you.
 
-> "Recalculating... recalculating... fine. I've sent you around this roundabout three times and you ignored every turn. You're on your own now — I'm going on mute."
+> "Recalculating... recalculating... fine. I've sent you around this roundabout three times and you ignored every turn. From here on, you're the navigation. I'm going on mute."
 
 ## How it works
 
